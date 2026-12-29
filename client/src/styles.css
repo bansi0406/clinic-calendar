@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { max-width: 1300px; margin: 0 auto; padding: 24px 16px; font-family: system-ui, sans-serif; background: #f6f5f3; color: #1f2937; }
+
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 20px; }
+nav::before { content: "Appointments"; margin-right: auto; font-size: 1.8rem; font-weight: 700; }
+nav a { padding: 10px 18px; border-radius: 999px; background: white; color: #111; text-decoration: none; }
+nav a:last-child { background: #111; color: white; }
+
+.layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 16px; align-items: start; }
+.card, .fc, form { background: white; border-radius: 18px; padding: 18px; box-shadow: 0 2px 10px rgb(0 0 0 / 0.05); }
+.card { margin-bottom: 16px; }
+.card h3 { margin: 0 0 12px; font-size: 1rem; }
+.doctor { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+small { display: block; color: #6b7280; font-weight: 400; }
+.count { margin: 0; font-size: 2.2rem; font-weight: 700; }
+
+.fc { --fc-border-color: #eeeae6; --fc-today-bg-color: #fffaf5; --fc-now-indicator-color: #f26b3a; }
+.fc .fc-toolbar { flex-wrap: wrap; gap: 8px; }
+.fc .fc-toolbar-title { font-size: 1.3rem; }
+.fc .fc-button { background: #f1efec; border: none; color: #111; text-transform: capitalize; }
+.fc .fc-button:hover { background: #e5e2de; color: #111; }
+.fc .fc-button-primary:not(:disabled).fc-button-active { background: #111; color: white; }
+.fc .fc-timegrid-slot { height: 2.4em; }
+.fc-event { border-width: 0 0 0 4px; border-radius: 8px; padding: 4px; cursor: grab; }
+
+form { display: grid; gap: 16px; max-width: 420px; margin: 0 auto; }
+form label { display: grid; gap: 6px; font-weight: 600; }
+form input, form select { width: 100%; padding: 10px 12px; font: inherit; border: 1px solid #ddd; border-radius: 10px; }
+form button { padding: 12px; font: inherit; background: #111; color: white; border: none; border-radius: 999px; cursor: pointer; }
+form button:disabled { opacity: 0.6; }
+.error { padding: 10px 14px; color: #b00020; background: #fef2f2; border-radius: 10px; }
+
+@media (max-width: 800px) { .layout { grid-template-columns: 1fr; } }
