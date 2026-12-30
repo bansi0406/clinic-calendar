@@ -20,8 +20,10 @@ small { display: block; color: #6b7280; font-weight: 400; }
 .fc .fc-button { background: #f1efec; border: none; color: #111; text-transform: capitalize; }
 .fc .fc-button:hover { background: #e5e2de; color: #111; }
 .fc .fc-button-primary:not(:disabled).fc-button-active { background: #111; color: white; }
-.fc .fc-timegrid-slot { height: 3.4em; }
-.fc-event { border-width: 0 0 0 4px; border-radius: 8px; padding: 4px; cursor: grab; }
+.fc .fc-timegrid-slot { height: 4em; }
+.fc-event { border-width: 0 0 0 4px; border-radius: 8px; padding: 2px 4px; cursor: grab; }
+.fc .fc-timegrid-event .fc-event-main { font-size: 0.75rem; line-height: 1.25; }
+.fc .fc-timegrid-event .fc-event-title { white-space: normal; }
 
 form { display: grid; gap: 16px; max-width: 420px; margin: 0 auto; }
 form label { display: grid; gap: 6px; font-weight: 600; }
