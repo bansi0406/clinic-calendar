@@ -28,4 +28,4 @@ React, React Router, Zustand, FullCalendar, Zod, Express, Mongoose, MongoDB Atla
 - `shared/` validation schema used by both
 
 ## Live demo
-Coming soon
+https://clinic-calendar-three.vercel.app
